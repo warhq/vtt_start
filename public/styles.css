@@ -23,6 +23,20 @@ body {
   padding: 2rem 1.25rem 3rem;
 }
 
+/* Den gemensamma menyn: lista och kod ligger i warhq/traveller-start. Här sätts bara färgerna och kant till kant. */
+traveller-sites {
+  display: block;
+  min-height: 35px;
+  margin: -2rem -1.25rem 2rem;
+  --sites-bg: var(--card-bg);
+  --sites-accent: var(--border);
+  --sites-fg: var(--text);
+  --sites-dim: var(--muted);
+  --sites-num: var(--muted);
+  --sites-here-fg: var(--text);
+  --sites-here-bg: var(--border);
+}
+
 header {
   max-width: 960px;
   margin: 0 auto 2rem;
